@@ -85,7 +85,7 @@ if __name__ == "__main__":
 
     new_emails = list_slack_joiners(subscribers)["slack_invite_emails"]
 
-    emails = "\n".join(new_emails)
+    emails = ", \n".join(new_emails)
 
     invite_to_slack_mgs = invite_users_chat_template(emails)
     logger.info(invite_to_slack_mgs)
